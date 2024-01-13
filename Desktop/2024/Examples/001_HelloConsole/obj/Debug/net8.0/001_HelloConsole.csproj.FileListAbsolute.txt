@@ -1,0 +1,15 @@
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\bin\Debug\net8.0\001_HelloConsole.exe
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\bin\Debug\net8.0\001_HelloConsole.deps.json
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\bin\Debug\net8.0\001_HelloConsole.runtimeconfig.json
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\bin\Debug\net8.0\001_HelloConsole.dll
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\bin\Debug\net8.0\001_HelloConsole.pdb
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\001_HelloConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\001_HelloConsole.AssemblyInfoInputs.cache
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\001_HelloConsole.AssemblyInfo.cs
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\001_HelloConsole.csproj.CoreCompileInputs.cache
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\001_HelloConsole.sourcelink.json
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\001_HelloConsole.dll
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\refint\001_HelloConsole.dll
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\001_HelloConsole.pdb
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\001_HelloConsole.genruntimeconfig.cache
+C:\Users\R\Desktop\2024\Examples\001_HelloConsole\obj\Debug\net8.0\ref\001_HelloConsole.dll
